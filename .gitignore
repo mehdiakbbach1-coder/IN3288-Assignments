@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Node.js
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
